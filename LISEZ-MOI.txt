@@ -1,0 +1,29 @@
+═══════════════════════════════════════════════
+  OpenSAGE Maroc v1.1
+  Comptabilite conforme CGNC Maroc
+═══════════════════════════════════════════════
+
+Installation:
+  1. Lancez "OpenSAGE_Maroc_1.1_Setup.exe"
+  2. Suivez les instructions (cliquer sur Suivant)
+  3. Un raccourci sera cree sur le bureau
+
+Utilisation:
+  - La base de donnees est cree automatiquement dans %APPDATA%
+  - Les donnees exemple (TemaTech Solutions SARL) sont pre-chargees
+  - Administrateur requis pour l'installation uniquement
+
+Contenu du package:
+  - OpenSAGE Maroc (app comptable)
+  - Plan Comptable Marocain (73 comptes)
+  - Taux TVA / IS / IR / CNSS 2026
+  - Modeles de documents (factures, paie, etc.)
+  - 11 PDF fillables
+  - Scripts Python (generation PDF, TVA, IS, etc.)
+  - Manuel complet de comptabilite marocaine
+
+Configuration requise:
+  - Windows 10 ou 11 (64-bit)
+  - Aucune installation prealable requise
+
+© 2026 OpenSAGE - Tous droits reserves

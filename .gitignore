@@ -1,0 +1,53 @@
+# Build artifacts / executables
+*.exe
+*.dll
+*.msi
+*.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Database (user-generated)
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Node (if any frontend)
+node_modules/
+
+# Logs
+*.log
+
+# Reports (generated output)
+REPORTS/
+reports/
+*.html.pdf
+*.html
+*.xlsx
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Inno Setup output
+Output/

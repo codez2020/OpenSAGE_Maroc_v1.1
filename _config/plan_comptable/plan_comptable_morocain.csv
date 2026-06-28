@@ -1,0 +1,148 @@
+Classe;Numero;Intitule;Type
+1;11;Capital et réserves;Passif
+1;1111;Capital social;Passif
+1;1121;Prime d'émission;Passif
+1;1131;Réserves légales;Passif
+1;1141;Réserves statutaires;Passif
+1;1151;Report à nouveau;Passif
+1;1161;Résultat de l'exercice;Passif
+1;12;Subventions d'investissement;Passif
+1;13;Provisions réglementées;Passif
+1;14;Emprunts et dettes financières;Passif
+1;1411;Emprunts auprès des établissements de crédit;Passif
+1;15;Provisions pour risques et charges;Passif
+1;1511;Provisions pour litiges;Passif
+1;16;Dettes de crédit-bail;Passif
+1;17;Autres dettes financières;Passif
+2;21;Immobilisations corporelles;Actif
+2;2111;Terrains;Actif
+2;2121;Constructions;Actif
+2;2131;Installations techniques;Actif
+2;2132;Matériel et outillage;Actif
+2;2141;Matériel de transport;Actif
+2;2151;Mobilier et matériel de bureau;Actif
+2;2152;Matériel informatique;Actif
+2;22;Immobilisations incorporelles;Actif
+2;2211;Frais d'établissement;Actif
+2;2221;Brevets, licences, marques;Actif
+2;2231;Fonds commercial;Actif
+2;23;Immobilisations financières;Actif
+2;2311;Titres de participation;Actif
+2;2321;Prêts immobilisés;Actif
+2;24;Amortissements;Actif
+2;2411;Amortissements des constructions;Actif
+2;2412;Amortissements du matériel;Actif
+3;31;Stocks de marchandises;Actif
+3;3111;Marchandises;Actif
+3;32;Stocks de matières premières;Actif
+3;33;Stocks de produits finis;Actif
+3;34;En-cours de production;Actif
+3;35;Provisions pour dépréciation des stocks;Actif
+4;41;Fournisseurs - Achats;Passif
+4;4111;Fournisseurs;Passif
+4;4121;Fournisseurs - Effets à payer;Passif
+4;4131;Fournisseurs - Retenues de garantie;Passif
+4;42;Clients;Actif
+4;4211;Clients;Actif
+4;4221;Clients - Effets à recevoir;Actif
+4;4231;Clients - Retenues de garantie;Actif
+4;4241;Clients douteux ou litigieux;Actif
+4;43;Personnel;Passif
+4;4311;Personnel - Rémunérations dues;Passif
+4;4321;Personnel - Charges à payer;Passif
+4;44;Organismes sociaux;Passif
+4;4411;CNSS;Passif
+4;4421;AMO;Passif
+4;4431;CIMR;Passif
+4;45;Etat;Passif
+4;4511;TVA due;Passif
+4;4512;TVA récupérable;Actif
+4;4521;IS exigible;Passif
+4;4531;IR retenue à la source;Passif
+4;4541;Taxe professionnelle;Passif
+4;46;Comptes d'associés;Passif
+4;4611;Associés - Comptes courants;Passif
+4;4621;Associés - Dividendes à payer;Passif
+4;47;Débiteurs et créditeurs divers;Actif
+4;4711;Débiteurs divers;Actif
+4;4721;Créditeurs divers;Passif
+4;48;Comptes de régularisation;Actif
+4;4811;Charges constatées d'avance;Actif
+4;4821;Produits constatés d'avance;Passif
+4;49;Provisions pour dépréciation;Actif
+4;4911;Provision pour dépréciation des clients;Actif
+5;51;Banque;Actif
+5;5111;Banque - Compte courant;Actif
+5;5121;Banque - Compte épargne;Actif
+5;5141;Banque - Compte en devises;Actif
+5;52;Chèques postaux;Actif
+5;53;Caisse;Actif
+5;5311;Caisse en MAD;Actif
+5;5321;Caisse en devises;Actif
+5;54;Règles d'avance;Actif
+5;55;Effets à encaisser;Actif
+5;56;Virements internes;Actif
+5;57;Valeurs à encaisser;Actif
+6;61;Achats de marchandises;Charge
+6;6111;Achats de marchandises;Charge
+6;6121;Variation des stocks de marchandises;Charge
+6;62;Achats de matières premières;Charge
+6;63;Autres achats;Charge
+6;6311;Achats de fournitures;Charge
+6;6321;Achats d'emballages;Charge
+6;64;Services extérieurs;Charge
+6;6411;Loyers;Charge
+6;6421;Entretien et réparations;Charge
+6;6431;Primes d'assurances;Charge
+6;6441;Honoraires;Charge
+6;6451;Publicité et relations publiques;Charge
+6;6461;Transports;Charge
+6;6471;Déplacements et missions;Charge
+6;6481;Frais postaux et télécommunications;Charge
+6;6491;Services bancaires;Charge
+6;65;Impôts et taxes;Charge
+6;6511;Taxe professionnelle;Charge
+6;6521;Taxe de services communaux;Charge
+6;6531;Droits d'enregistrement;Charge
+6;6541;Taxes sur les conventions;Charge
+6;6545;Taxe d'abattage;Charge
+6;66;Charges de personnel;Charge
+6;6611;Rémunérations brutes;Charge
+6;6621;Charges CNSS patronales;Charge
+6;6631;Charges AMO patronales;Charge
+6;6641;Indemnités et avantages;Charge
+6;6651;Formation professionnelle;Charge
+6;67;Dotations d'exploitation;Charge
+6;6711;Dotations aux amortissements;Charge
+6;6721;Dotations aux provisions;Charge
+6;68;Autres charges d'exploitation;Charge
+6;6811;Pertes sur créances irrécouvrables;Charge
+6;6821;Charges diverses de gestion;Charge
+6;69;Charges financières;Charge
+6;6911;Intérêts des emprunts;Charge
+6;6921;Agios bancaires;Charge
+6;6931;Pertes de change;Charge
+7;71;Ventes de marchandises;Produit
+7;7111;Ventes de marchandises au Maroc;Produit
+7;7121;Ventes de marchandises à l'export;Produit
+7;72;Ventes de produits finis;Produit
+7;73;Prestations de services;Produit
+7;7311;Prestations de services au Maroc;Produit
+7;7321;Prestations de services à l'export;Produit
+7;74;Produits accessoires;Produit
+7;75;Variation des stocks de produits;Produit
+7;76;Subventions d'exploitation;Produit
+7;77;Reprises et transferts de charges;Produit
+7;78;Autres produits d'exploitation;Produit
+7;79;Produits financiers;Produit
+7;7911;Intérêts et revenus assimilés;Produit
+7;7921;Gains de change;Produit
+8;81;Résultat exceptionnel;Produit/Charge
+8;8111;Produits exceptionnels;Produit
+8;8121;Charges exceptionnelles;Charge
+8;82;Résultat net;Produit/Charge
+8;8211;Résultat net de l'exercice;Produit/Charge
+9;91;Engagements hors bilan;Hors bilan
+9;9111;Cautions reçues;Hors bilan
+9;9121;Cautions données;Hors bilan
+9;9131;Avals et garanties;Hors bilan
